@@ -15,6 +15,7 @@ network:
   allowed:
     - github.blog
     - github.com
+    - awesome-copilot.github.com
 tools:
   bash: false
   cli-proxy: false
@@ -29,10 +30,11 @@ safe-outputs:
 
 # Update GitHub Info
 
-Read `notes/mona-notes.md` and the current `site/content/github-info.md`. Use web-fetch to read both:
+Read `notes/mona-notes.md` and the current `site/content/github-info.md`. Use web-fetch to read all three sources:
 
 - https://github.blog/latest/
 - https://github.blog/changelog/
+- https://awesome-copilot.github.com/workflows/
 
 Identify recent updates that are useful to developers and fit the page's editorial angle. Verify every proposed detail against the fetched official source, link to the specific source, and keep summaries short and practical. Preserve the existing structure and unrelated content; edit only `site/content/github-info.md`.
 
