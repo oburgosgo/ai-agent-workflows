@@ -17,7 +17,7 @@ network:
     - github.com
     - awesome-copilot.github.com
 tools:
-  bash: ["git:*"]
+  bash: ["git status", "git switch:*", "git add:*", "git commit:*"]
   cli-proxy: false
   edit: true
   web-fetch:
