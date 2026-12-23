@@ -17,7 +17,7 @@ network:
     - github.com
     - awesome-copilot.github.com
 tools:
-  bash: ["git status", "git switch:*", "git add:*", "git commit:*"]
+  bash: ["git status:*", "git diff:*", "git log:*", "git switch:*", "git add:*", "git commit:*"]
   cli-proxy: false
   edit: true
   web-fetch:
@@ -40,4 +40,4 @@ Identify recent updates that are useful to developers and fit the page's editori
 
 If a source cannot be fetched or its information cannot be verified, do not guess or make a partial update; report the workflow as incomplete. If there is no useful new information or no meaningful change to make, call `noop` with a brief reason.
 
-When there is a meaningful update, create a local branch, stage and commit the edited file, then call the configured `create_pull_request` safe output to open one ready-for-review pull request with a concise summary and source links. State in the PR description that the update is for Mona to review. Do not push directly or write directly to the repository or main branch.
+When there is a meaningful update, review the diff, then use separate Bash calls to create a local branch with `git switch -c`, stage and commit the edited file, and call the configured `create_pull_request` safe output to open one ready-for-review pull request with a concise summary and source links. Use only the allowed Git commands, without `--no-pager`. State in the PR description that the update is for Mona to review. Do not push directly or write directly to the repository or main branch.
